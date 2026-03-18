@@ -8,11 +8,11 @@
         <version>3.4.0</version>
         <relativePath/>
     </parent>
-    <groupId>smart-wallet</groupId>
-    <artifactId>smart-wallet-application</artifactId>
+    <groupId>soundify</groupId>
+    <artifactId>soundify</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>Smart Wallet Application</name>
-    <description>Smart Wallet Application</description>
+    <name>Soundify</name>
+    <description>Soundify-Application</description>
     <properties>
         <java.version>17</java.version>
     </properties>
