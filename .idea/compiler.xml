@@ -6,6 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="soundify" />
       </profile>
     </annotationProcessing>
   </component>
@@ -13,6 +14,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="CourseProject" options="-parameters" />
       <module name="smart-wallet-application" options="-parameters" />
+      <module name="soundify" options="-parameters" />
     </option>
   </component>
 </project>

@@ -1,4 +1,4 @@
-package app.courseproject.config;
+package app.soundify.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
